@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Alumni Connect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+    <div class="container header-container">
+        <a href="index.html" class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            AlumniConnect
+        </a>
+        
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#directory">Directory</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="mentorship.html">Mentorship</a></li>
+        </ul>
+        
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="mobile-auth">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+    </div>
+</header>
+    
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Connect With Your College Community</h1>
+            <p>Reconnect with old friends, network with professionals, and discover opportunities with your alma mater's alumni network.</p>
+            <div class="hero-buttons">
+                <a href="register.html" class="btn">Join Now</a>
+                <a href="#directory" class="btn btn-outline">Find Alumni</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Join Our Network?</h2>
+                <p>Our platform offers numerous benefits to help you stay connected and grow professionally</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Networking</h3>
+                    <p>Connect with alumni across various industries and build valuable professional relationships.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Career Opportunities</h3>
+                    <p>Access exclusive job postings, internships, and mentorship opportunities from fellow alumni.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Events</h3>
+                    <p>Participate in reunions, webinars, workshops, and networking events organized just for alumni.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Latest News</h3>
+                    <p>Stay updated with the latest news, achievements, and developments from your alma mater.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="alumni-directory" id="directory">
+        <div class="container">
+            <div class="section-title">
+                <h2>Alumni Directory</h2>
+                <p>Find and connect with fellow alumni from your graduation year, industry, or location</p>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" class="alumni-search-input" id="alumni-search" placeholder="Search by name, graduation year, company, or location...">
+                <button type="button" class="alumni-search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="alumni-grid">
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of John Anderson, Business Executive">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>John Anderson</h3>
+                        <p class="graduation">Class of 2010, Business Administration</p>
+                        <p class="position">VP of Marketing at TechCorp</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:john.anderson@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/johnanderson" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Sarah Johnson, Software Engineer">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Sarah Johnson</h3>
+                        <p class="graduation">Class of 2015, Computer Science</p>
+                        <p class="position">Senior Software Engineer at DataSoft</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:sarah.johnson@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/sarahjohnson" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Michael Chen, Healthcare Professional">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Michael Chen</h3>
+                        <p class="graduation">Class of 2008, Medicine</p>
+                        <p class="position">Chief Medical Officer at HealthPlus</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:michael.chen@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/michaelchen" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Emily Rodriguez, Finance Director">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Emily Rodriguez</h3>
+                        <p class="graduation">Class of 2012, Economics</p>
+                        <p class="position">Finance Director at Global Bank</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:emily.rodriguez@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/emilyrodriguez" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="alumni.html" class="btn">View All Alumni</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-title">
+                <h2>Upcoming Events</h2>
+                <p>Join our upcoming events to network, learn, and reconnect with the community</p>
+            </div>
+            
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">15</div>
+                        <div class="month">June</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Annual Alumni Meetup</h3>
+                        <p>Join us for our yearly gathering of graduates from all years and programs.</p>
+                        <div class="event-details">
+                            <span><i class="fas fa-clock"></i> 6:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Campus Hall</span>
+                        </div>
+                        <a href="event-registration.html" class="btn btn-accent">Register</a>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">22</div>
+                        <div class="month">June</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Career Networking Workshop</h3>
+                        <p>Learn how to leverage your alumni network for career advancement.</p>
+                        <div class="event-details">
+                            <span><i class="fas fa-clock"></i> 2:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Virtual Event</span>
+                        </div>
+                        <a href="event-registration.html" class="btn btn-accent">Register</a>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">05</div>
+                        <div class="month">July</div>
+                    </div>
+                    <div class="event-info">
+                        <h3>Industry Leaders Panel</h3>
+                        <p>Hear from successful alumni about trends in technology, business, and healthcare.</p>
+                        <div class="event-details">
+                            <span><i class="fas fa-clock"></i> 4:30 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Business Center</span>
+                        </div>
+                        <a href="#" class="btn btn-accent">Register</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="events.html" class="btn">View All Events</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="news" id="news">
+        <div class="container">
+            <div class="section-title">
+                <h2>Alumni News & Updates</h2>
+                <p>Stay informed about the latest achievements and news from our alumni community</p>
+            </div>
+            
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Alumni achievement award ceremony with graduates celebrating">
+                    </div>
+                    <div class="news-content">
+                        <h3>Alumni Honored with Achievement Awards</h3>
+                        <p>Five distinguished alumni recognized for outstanding contributions to their fields at annual ceremony.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> June 5, 2023</span>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Scholarship recipients smiling with university officials">
+                    </div>
+                    <div class="news-content">
+                        <h3>New Scholarship Fund Established</h3>
+                        <p>Alumni donors create new endowment to support first-generation college students.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> May 22, 2023</span>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="University campus with new building construction in progress">
+                    </div>
+                    <div class="news-content">
+                        <h3>Campus Expansion Project Approved</h3>
+                        <p>New science and technology center to be built with support from alumni donations.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> April 30, 2023</span>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="news.html" class="btn">View All News</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Alumni Say</h2>
+                <p>Hear from graduates who have benefited from our alumni network</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial">
+                    <p class="testimonial-text">The alumni network helped me find my current position through a connection I made at an event. The relationships I've built have been invaluable to my career growth.</p>
+                    <div class="testimonial-author">David Kim</div>
+                    <div class="testimonial-role">Class of 2012, Product Manager at TechVision</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>AlumniConnect</h3>
+                    <p>Stay connected with your alma mater and fellow graduates through our comprehensive alumni network platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#directory">Directory</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="jobs.html">Jobs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Career Services</a></li>
+                        <li><a href="mentorship.html">Mentorship Program</a></li>
+                        <li><a href="#">Volunteer Opportunities</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 University Ave, City, State</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> alumni@university.edu</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 AlumniConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

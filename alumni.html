@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Directory - AlumniConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                AlumniConnect
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="alumni.html">Directory</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="mentorship.html">Mentorship</a></li>
+            </ul>
+            
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn">Register</a>
+            </div>
+
+            <div class="mobile-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="alumni-directory">
+        <div class="container">
+            <div class="section-title">
+                <h2>Alumni Directory</h2>
+                <p>Find and connect with fellow alumni from your graduation year, industry, or location.</p>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" id="alumni-search" placeholder="Search by name, graduation year, company, or location...">
+                <button type="button"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="alumni-grid">
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of John Anderson, Business Executive">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>John Anderson</h3>
+                        <p class="graduation">Class of 2010, Business Administration</p>
+                        <p class="position">VP of Marketing at TechCorp</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:john.anderson@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/johnanderson" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Sarah Johnson, Software Engineer">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Sarah Johnson</h3>
+                        <p class="graduation">Class of 2015, Computer Science</p>
+                        <p class="position">Senior Software Engineer at DataSoft</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:sarah.johnson@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/sarahjohnson" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Michael Chen, Healthcare Professional">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Michael Chen</h3>
+                        <p class="graduation">Class of 2008, Medicine</p>
+                        <p class="position">Chief Medical Officer at HealthPlus</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:michael.chen@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/michaelchen" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Emily Rodriguez, Finance Director">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Emily Rodriguez</h3>
+                        <p class="graduation">Class of 2012, Economics</p>
+                        <p class="position">Finance Director at Global Bank</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:emily.rodriguez@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="https://www.linkedin.com/in/emilyrodriguez" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1542152226-7248b61c167b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Mark Davis">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Mark Davis</h3>
+                        <p class="graduation">Class of 2005, Law</p>
+                        <p class="position">Partner at Global Law Firm</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:mark.davis@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="#" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alumni-card">
+                    <div class="alumni-img">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Portrait of Jane Doe">
+                    </div>
+                    <div class="alumni-info">
+                        <h3>Jane Doe</h3>
+                        <p class="graduation">Class of 2018, Graphic Design</p>
+                        <p class="position">Lead Designer at Creative Co.</p>
+                        <div class="alumni-actions">
+                            <a href="mailto:jane.doe@example.com"><i class="fas fa-envelope"></i> Message</a>
+                            <a href="#" target="_blank"><i class="fas fa-user-plus"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>AlumniConnect</h3>
+                    <p>Stay connected with your alma mater and fellow graduates through our comprehensive alumni network platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="alumni.html">Directory</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="jobs.html">Jobs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Career Services</a></li>
+                        <li><a href="mentorship.html">Mentorship Program</a></li>
+                        <li><a href="#">Volunteer Opportunities</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 University Ave, City, State</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> alumni@university.edu</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 AlumniConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
